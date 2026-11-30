@@ -1,0 +1,6 @@
+# Ensemble learning and SVM
+A decision tree recursively partitions feature space. Deep trees can have high variance. Bagging fits trees on bootstrap samples and averages probabilities; random forests additionally sample candidate features at each split, reducing correlation between trees. More trees usually stabilize predictions but cost computation. max_depth and min_samples_leaf control complexity.
+Boosting instead builds models sequentially to correct earlier errors; gradient boosting fits negative loss gradients. Learning rate and number of estimators interact.
+SVM finds a maximum-margin separating hyperplane. Support vectors determine the boundary. C penalizes violations: larger C generally permits less regularization. RBF kernels permit nonlinear boundaries; gamma controls locality. Standardize inputs inside a pipeline because distances depend on scale.
+Compare models using stratified splits and balanced accuracy, precision, recall and F1. Select models using training-only validation, then evaluate once on test data. Feature importance is not causality.
+Discussion: why might a shallow forest generalize better than a deep tree? Why does boosting differ from bagging?
