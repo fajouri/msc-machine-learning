@@ -1,0 +1,16 @@
+# Unsupervised learning
+## S09 — Finding structure
+Unlike classification, clustering has no target labels during fitting. Imagine grouping app customers by usage and spending without knowing their customer types. Features with large units can dominate Euclidean distance; standardize when appropriate, but justify feature weights.
+K-means alternates nearest-centroid assignment and centroid updates to minimize within-cluster squared distance. It requires k, favors compact roughly spherical clusters and is sensitive to initialization and outliers. Multiple initializations reduce local-optimum risk. Inertia always decreases or stays constant as k increases; an elbow is a heuristic, not proof.
+Agglomerative clustering starts with individual observations and merges groups. Ward linkage minimizes the increase in within-cluster variance and uses Euclidean geometry. Single linkage can chain points; complete linkage favors compact groups. A dendrogram illustrates merge heights, not probabilities.
+DBSCAN uses eps neighborhoods and min_samples to identify dense core points, reachable border points and noise (-1). It can recover curved clusters without specifying k, but struggles with varying density and high-dimensional distances. Scale features and compare several eps values.
+Silhouette compares within-cluster distance a with nearest-other-cluster distance b: (b-a)/max(a,b). Higher is generally better for compact separation; it is undefined with fewer than two clusters or one cluster per observation. For DBSCAN report noise coverage separately and calculate silhouette on non-noise points only if valid; scores on different subsets are not directly comparable. Labels are arbitrary identifiers, not ranks.
+## S10 — Representing structure
+PCA centers data and finds orthogonal directions of maximum variance. Projection onto leading components compresses information; explained variance ratio measures retained variance, not classification accuracy. Scaling changes the result. Fit preprocessing and PCA on training data only when evaluating downstream generalization. Reconstruction error measures information loss in the chosen feature space.
+t-SNE emphasizes local neighborhood similarity through a nonlinear embedding. Perplexity affects neighborhood scale and must be smaller than sample count. Compare seeds and settings; distances between islands, their areas and apparent cluster counts are not reliable global evidence. Standard t-SNE in scikit-learn has no out-of-sample transform.
+An autoencoder learns an encoder and decoder by minimizing reconstruction loss. A bottleneck can learn nonlinear representations; a linear bottleneck with squared loss under suitable conditions spans the PCA subspace. Nonlinear models need validation, regularization and compute; low reconstruction error does not establish useful clusters. The lab uses a small MLP with input as target, extracts its bottleneck and measures held-out reconstruction error against PCA.
+## References
+- https://scikit-learn.org/stable/modules/clustering.html
+- https://scikit-learn.org/stable/modules/decomposition.html
+- https://scikit-learn.org/stable/modules/manifold.html
+- https://scikit-learn.org/stable/modules/neural_networks_supervised.html
