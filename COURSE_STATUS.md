@@ -1,14 +1,20 @@
 # M5 Machine Learning — course status
 
-Updated 5 November 2026. This is the simple working checklist; it does **not** constitute institutional or professor approval.
+Updated 9 December 2026. Working checklist, not institutional or professor approval.
 
 | Session | Current visible material | Next check |
 | --- | --- | --- |
-| S01 | Existing brief, lecture, exercises, references, Colab lab, completion record and manifest | Confirm professor review; verify editable slides and student release |
-| S02 | README, detailed lecture, 17-slide Markdown source, exercises and Colab notebook created | Run Colab end-to-end, produce/edit PPTX, professor review before student release |
-| S03 | README, detailed lecture, 18-slide editable PPTX and source, professor script, exercises, concept notebook and gamified step-by-step tutorial (100 core XP + 20 optional bonus) created | Local notebook execution and XP checks passed; slides rendered and inspected. Check Google Colab behaviour and professor academic review before student release |
-| S04 | README, detailed lecture, 18-slide source, exercises and student notebook created on master | Execute notebook end-to-end; render and inspect editable PPTX; verify Colab; professor academic review before student release |
-| S05–S16 | Detailed session allocation in curriculum files | Prepare materials one session at a time |
+| S01 | Brief, lecture, exercises, references, Colab lab, completion record and manifest | Confirm professor review and editable slides |
+| S02 | Lecture, slides source, PPTX/PDF, speaker script, exercises, notebook and tutorial | Verify Colab and academic review |
+| S03 | Lecture, editable PPTX, speaker script, exercises, notebook and tutorial | Prior local execution and XP checks passed; confirm Colab and academic review |
+| S04 | Lecture, slides source, exercises, notebook and tutorial | Produce editable PPTX; execute notebook |
+| S05 | ML classification PPTX and tutorial notebook; unrelated symbol-table/DSA material mixed into folder and README | Separate unrelated content after review; verify ML materials |
+| S06 | Lecture and tutorial | Missing linked student notebook and editable PPTX |
+| S07–S08 | Combined 180-minute workshop: lecture, exercises, notebook, two tutorials and interactive HTML | Verify notebook and HTML; produce editable PPTX if needed |
+| S09–S10 | Combined 180-minute workshop: README, lecture, 18-slide outline, exercises and Colab notebook | Execute notebook, produce editable PPTX and review academic coverage |
+| S11–S16 | Curriculum allocation only | Prepare materials sequentially |
+
+Combined workshops are compressed teaching adaptations; official 48 contact hours and assessment weights remain unchanged. Confirm how remaining contact hours will be delivered. No new notebook execution or slide rendering was performed during this inventory update.
 
 ## Governance
 
