@@ -11,7 +11,7 @@ Updated 9 December 2026. Working checklist, not institutional or professor appro
 | S05 | ML classification PPTX and tutorial notebook; unrelated symbol-table/DSA material mixed into folder and README | Separate unrelated content after review; verify ML materials |
 | S06 | Lecture and tutorial | Missing linked student notebook and editable PPTX |
 | S07–S08 | Combined 180-minute workshop: lecture, exercises, notebook, two tutorials and interactive HTML | Verify notebook and HTML; produce editable PPTX if needed |
-| S09–S10 | Combined 180-minute workshop: README, lecture, 18-slide outline, exercises and Colab notebook | Execute notebook, produce editable PPTX and review academic coverage |
+| S09–S10 | Combined 180-minute workshop: README, lecture, 18-slide outline, exercises, Colab notebook and interactive AI Explorer Academy HTML | Test browser interactions and notebook; review academic coverage (HTML replaces editable PPTX) |
 | S11–S16 | Curriculum allocation only | Prepare materials sequentially |
 
 Combined workshops are compressed teaching adaptations; official 48 contact hours and assessment weights remain unchanged. Confirm how remaining contact hours will be delivered. No new notebook execution or slide rendering was performed during this inventory update.
