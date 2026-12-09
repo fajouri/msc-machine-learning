@@ -11,5 +11,6 @@ Prerequisites: scaling, train/test splits, Python and scikit-learn.
 - 140–170: autoencoder demonstration and comparison
 - 170–180: exit ticket
 ## Materials
-[Lecture](lecture.md) · [Slides source](slides.md) · [Exercises](exercises.md) · [Colab notebook](student-lab.ipynb)
+[Interactive AI Explorer Academy](interactive-academy.html) · [Lecture](lecture.md) · [Slides source](slides.md) · [Exercises](exercises.md) · [Colab notebook](student-lab.ipynb)
 Use synthetic data and the public scikit-learn digits dataset. No graded assessment changes.
+The browser academy offers six interactive missions and six knowledge checks (200 formative XP). It replaces the planned editable PowerPoint for this workshop; browser and notebook execution checks remain pending.
